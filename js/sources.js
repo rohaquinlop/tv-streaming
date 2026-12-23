@@ -25,8 +25,8 @@ var StreamSources = {
       "http://181.78.8.199:8000/play/a0jz/index.m3u8",
       "http://181.78.21.38:8000/play/a0b5/index.m3u8",
       "http://181.79.87.131:8000/play/a0f0/index.m3u8",
-      "http://190.121.140.222:8081/CARACOL/index.m3u8",
-      "http://200.115.96.61:9090/play/a0jk/index.m3u8"
+      "http://200.115.96.61:9090/play/a0jk/index.m3u8",
+      "http://190.121.140.222:8081/CARACOL/index.m3u8"
     ],
     "rcn": [
       "http://181.78.17.228:8081/RCN-HD/index.m3u8",
