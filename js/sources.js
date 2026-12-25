@@ -19,14 +19,14 @@ var StreamSources = {
       "http://45.166.93.156:9999/play/a0f5/index.m3u8",
       "http://179.1.199.50:9000/play/a0a1/index.m3u8",
       "http://167.250.223.26:9998/play/a05e/index.m3u8",
-      "http://168.228.44.241:9997/play/a03t/index.m3u8",
       "http://179.60.224.196:8000/play/a0hw/index.m3u8",
       "http://181.78.8.199:8000/play/a0b0/index.m3u8",
       "http://181.78.8.199:8000/play/a0jz/index.m3u8",
       "http://181.78.21.38:8000/play/a0b5/index.m3u8",
       "http://190.121.140.222:8081/CARACOL/index.m3u8",
       "http://200.115.96.61:9090/play/a0jk/index.m3u8",
-      "http://38.211.118.56:50002/play/a0gq/index.m3u8"
+      "http://38.211.118.56:50002/play/a0gq/index.m3u8",
+      "http://45.188.229.33:8000/play/a0vh/index.m3u8"
     ],
     "rcn": [
       "http://181.78.17.228:8081/RCN-HD/index.m3u8",
